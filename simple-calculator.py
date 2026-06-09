@@ -28,7 +28,7 @@ def get_number(prompt):
         try:
             return float(input(prompt))
         except ValueError:
-            print(" That doesn't look like a number. Please try again.\n")
+            print("  ⚠  That doesn't look like a number. Please try again.\n")
 
 
 def calculator():
@@ -50,12 +50,12 @@ def calculator():
 
         # Exit condition
         if choice == "5":
-            print("\nThank you for using Simple Calculator.")
+            print("\nThank you for using Simple Calculator. Goodbye! 👋")
             break
 
         # Validate menu choice
         if choice not in ("1", "2", "3", "4"):
-            print(" Invalid choice. Please enter a number between 1 and 5.")
+            print("  ⚠  Invalid choice. Please enter a number between 1 and 5.")
             continue
 
         # Get numbers from user
@@ -89,7 +89,7 @@ def calculator():
         # Ask if user wants to continue
         again = input("\nDo you want to perform another calculation? (yes/no): ").strip().lower()
         if again not in ("yes", "y"):
-            print("\nThank you for using Simple Calculator.")
+            print("\nThank you for using Simple Calculator. Goodbye! 👋")
             break
 
 
