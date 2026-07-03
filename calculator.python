@@ -1,3 +1,0 @@
-print("Addition:",2+2)
-print("Subraction:",5-2)
-print("Multiplication:",4*2)
